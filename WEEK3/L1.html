@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> CSS Selectors</title>
+        <style>
+            p {
+                text-align: center;
+                font-family: 'Times New Roman', Times, serif;
+                color:blue;
+            }
+            #para1{
+                text-align: left;
+                color:rgb(204, 124, 20);
+                font-size: medium;
+                font-style: italic;
+            }
+            ul {
+                text-align: center;
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+                color:plum
+            }
+            a[target]{
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                color: blueviolet;
+            }
+            p::first-letter{
+                color:brown;
+                font-size: 30px;
+            }
+            a:hover{
+                background-color: lightblue;
+            }
+            li:nth-child(even){
+                background-color: bisque;
+                color:black
+            }
+            h1::before{
+                content:"*";
+                color : goldenrod
+            }
+        </style>
+    </head>
+    <body>
+        <h1> About the CSS Selectors</h1>
+        <p> CSS Selectors are used to find the html elements to style.There are five types of css selectors.</p>
+        <ul class = "center">
+        <li>Simple selectors (select elements based on name, id, class)</li>
+        <li>Combinator selectors (select elements based on a specific relationship between them)</li>
+        <li>Pseudo-class selectors (select elements based on a certain state)</li>
+        <li>Pseudo-elements selectors (select and style a part of an element)</li>
+        <li>Attribute selectors (select elements based on an attribute or attribute value)</li>
+        </ul>
+        <a href = "https://www.w3schools.com/css/css_selectors.asp" target ="_blank">About CSS Selectors</a>
+        <br>
+        <div id ="para1">
+        <h2>London</h2>
+        <p>London is the capital city of England.</p>
+        </div>
+
+    </body>
+</html>
