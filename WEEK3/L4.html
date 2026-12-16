@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Navigation Bar</title>
+    <style>
+        nav {
+            background-color: pink;
+            padding: 15px;
+        }
+        ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+        li {
+            display: inline-block;
+            margin-right: 25px;
+        }
+        a {
+            text-decoration: none;
+            color: white;
+            font-size: 20px;
+            padding: 10px;
+        }
+
+        a:hover {
+            background-color: purple;
+        }
+        @media (max-width: 600px) {
+            li {
+                display: block;
+                margin: 10px 0;
+            }
+            nav {
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Navigation Bar & Responsive Media Queries</h1>
+    <nav>
+        <ul>
+            <li><a href="https://www.w3schools.com/">Home</a></li>
+            <li><a href="https://www.w3schools.com/about/default.asp">About</a></li>
+            <li><a href="https://www.w3schools.com/css/default.asp">Courses</a></li>
+            <li><a href="https://campus.w3schools.com/pages/for-teams?_gl=1*1dm24t6*_ga*MTQ5NDMxOTE2NC4xNzk2ODA3MDk0*_ga_9YNMTB56NB*czE3OTc0MzQ5MTIkbzQkZzEkdDE3OTc0MzUwMjYkajYwJGwwJGgw*_gcl_au*NjA3MTY1Nzk1LjE3OTY4MDc2ODE.">Services</a></li>
+            <li><a href="https://www.w3schools.com/forum/index.php">Contact</a></li>
+        </ul>
+    </nav>
+    <h2>Welcome to My Website</h2>
+    <p>
+        This webpage demonstrates a horizontal navigation bar
+        using HTML and CSS. When the screen width is 600px or
+        less, the navigation menu changes into a vertical layout.
+    </p>
+</body>
+</html>
