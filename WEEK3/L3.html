@@ -1,26 +1,121 @@
+
 <!DOCTYPE html>
 <html>
 <head>
-    <title> CSS positioning</title>
+    <title>CSS Positioning</title>
     <style>
-        div.static{
-            position:static;
-            color:blueviolet
+        div.static {
+            position: static;
+            color: blueviolet;
+            background-color: lightyellow;
         }
-        div.relative{
+        div.relative {
             position: relative;
             left: 15px;
             top: 10px;
-            color:azure
+            color: darkblue;
+            background-color: lightblue;
+        }
+        img {
+            float: left;
+            width: 150px;
+            height: 150px;
+            margin-right: 15px;
+            margin-bottom: 10px;
+        }
+        .float-section {
+            min-height: 170px;
+        }
+        .container {
+            position: relative;
+            min-height: 200px;
+            background-color: #f2f2f2;
+            margin-top: 20px;
+            padding: 10px;
+        }
+        .sidebar {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            width: 180px;
+            height: 100%;
+            background-color: orange;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+        .content {
+            margin-left: 200px;
+            padding: 15px;
+            background-color: lightcyan;
+            min-height: 130px;
+        }
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgb(110, 172, 225);
+            color: white;
+            text-align: center;
+            padding: 15px;
+            z-index: 1000;
+            box-sizing: border-box;
+        }
+        body {
+            padding-top: 65px;
         }
     </style>
 </head>
+
 <body>
-<h1> About CSS positioning</h1>
-<p> Position:static</p>
-<div class="static">An element with position:static is positioned according to normal flow of page</div>
-<br>
-<p> Position: relative</p>
-<div class="relative">An element with position: relative; is positioned relative to its normal position in the document flow.</div>
+    <div class="header">
+        <h2>ADVANCED CSS POSITIONING</h2>
+    </div>
+    <h1>About CSS Positioning</h1>
+    <h2>Position: Static</h2>
+    <div class="static">
+        An element with position: static is positioned according
+        to the normal flow of the page.
+    </div>
+    <h2>Position: Relative</h2>
+    <div class="relative">
+        An element with position: relative is positioned relative
+        to its normal position in the document flow.
+    </div>
+    <h2>Float Image to the Left</h2>
+
+    <div class="float-section">
+        <img src="image.jpg"alt="Sample Image">
+        <p>
+            CSS float property is used to place an image on the
+            left side of a paragraph. When float: left is applied,
+            the text wraps around the image. It helps in creating
+            simple and attractive webpage layouts.
+        </p>
+
+    </div>
+<h2>Two Column Layout</h2>
+<div class="container">
+    <div class="sidebar">
+        <h3>Student Portal</h3>
+        <p>Dashboard</p>
+        <p>My Courses</p>
+        <p>Assignments</p>
+        <p>Results</p>
+    </div>
+    <div class="content">
+        <h3>Welcome to Student Portal</h3>
+        <p>
+            The Student Portal provides information about
+            academic activities and student performance.
+            Students can access their courses, check
+            assignments, view examination results and
+            track their academic progress.
+        </p>
+        <p>
+            This portal helps students manage their
+            academic activities in one place.
+        </p>
+    </div>
 </body>
 </html>
