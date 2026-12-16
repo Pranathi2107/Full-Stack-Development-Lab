@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> CSS Box Model </title>
+        <style>
+            .container{
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+            .box {
+                width: 350px;
+                height: 100px;
+                text-align: center;
+                padding:25px;
+                margin:20px;
+                border:10px solid greenyellow;
+                border-radius: 40px;
+                box-sizing: content-box;
+                font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+                font-size: large;
+                background-color:lightblue;
+            }
+        </style>
+    </head>
+    <body>
+        <h1> CSS BOX MODEL</h1>
+        <div class ="container">
+        <div class ="box"> About the CSS Box Model fundamentals</div>
+        <div class ="box">
+        The CSS box model is essentially a box that wraps around every HTML element.
+        Every box consists of four parts: content, padding, borders and margins.
+        </div>
+        <div class = "box">
+        Content - The content of the box, where text and images appear.Padding - Clears an area around the content.
+        Border - A border that goes around the padding and content.Margin - Clears an area outside the border.
+        </div>
+        </div>
+    </body>
+</html>
